@@ -1,11 +1,11 @@
-**Shop Commands**
+<h3 id="commands">Shop Commands</h3>
 
 | Command | Subcommands                                                                                                                                                                 | Description                    |
 |---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|
 | /shop   | <ul><li>add</li><li>browse</li><li>buy</li><li>create</li><li>delete</li><li>deposit</li><li>sell</li><li>transfer</li><li>remove</li><li>update</li><li>withdraw</li></ul> | Interact with the current shop |
 | /shops  |                                                                                                                                                                             | View the Shops plugin info     |
 
-**Shop Subcommands**
+<h3 id="subcommands">Shop Subcommands</h3>
 
 *To run a shop subcommand, type /shop \<subcommand\> \[ arguments... \]. <br>(Example: "/shop add emerald 5" will add 5 emeralds to the current shop)*
 
