@@ -1,4 +1,4 @@
-**Permissions**
+<h3 id="permissions">Permissions</h3>
 
 Utilizing wildcard permissions (ex: shops.cmd.*) will allow you to quickly grant multiple permissions instead of having to include each individual permission.
 
