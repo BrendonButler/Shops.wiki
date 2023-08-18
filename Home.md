@@ -2,7 +2,7 @@
 
 [![CurseForge Downloads](https://img.shields.io/curseforge/dt/873479?logo=curseforge&logoColor=black&label=&color=f16436)](https://www.curseforge.com/minecraft/bukkit-plugins/command-shops "CurseForge Downloads") [![GitHub downloads](https://img.shields.io/github/downloads/BrendonButler/Shops/total?label=&logo=github)](https://github.com/BrendonButler/Shops/releases "GitHub Downloads")
 
-![Shops social image](https://repository-images.githubusercontent.com/388618586/0d033997-0fcd-44db-a53d-c635f8bc38f5)
+![Shops social image](https://repository-images.githubusercontent.com/388618586/2bc0f5a2-80f8-4cc7-859b-962e4d5e773d)
 
 ### What is Shops?
 _Shops is a vanilla-style, command-driven shopping plugin for Spigot Servers._ 
@@ -34,21 +34,19 @@ feature or request to be in accordance with my goals for this project.
 
 ### How can I contribute?
 If you're looking to implement any of the [open issues](https://github.com/BrendonButler/Shops/issues) please review 
-the [Contributing Guidelines]().
+the [Contributing Guidelines](https://github.com/BrendonButler/Shops/blob/develop/CONTRIBUTING.md).
 
 This can be a great way to add projects and workflows to your portfolio and resumé.
 
-I would like to restate the importance of following the [Contributing Guidelines]() carefully as to make the review process 
+I would like to restate the importance of following the [Contributing Guidelines](https://github.com/BrendonButler/Shops/blob/develop/CONTRIBUTING.md) carefully as to make the review process 
 smoother.
-
-<!-- TODO: Add Contributions Link -->
 
 ### Who owns Shops?
 <table>
     <tr>
         <td style="width:120px;"><img src="https://avatars.githubusercontent.com/u/8996868?v=4&size=100" alt="Image of Brendon Butler"></td>
         <td style="vertical-align:top;">
-            <h3 style="margin:0;">Brendon Butler</h3>
+            <h3 style="margin:0;"><a href="https://github.com/BrendonButler">Brendon Butler</a></h3>
             <hr style="margin-top:10px;margin-bottom:5px;">
             I'm a Software Developer who has been programming on-and-off for over 10 years and professionally for a couple years.
         </td>
