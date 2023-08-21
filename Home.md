@@ -7,8 +7,12 @@
 ### What is Shops?
 _Shops is a vanilla-style, command-driven shopping plugin for Spigot Servers._ 
 
+![shop-base.png](images/shop-base.png)
+
 As a shopping plugin, you can create location based stores and add/remove/update items in the inventory for your (stores).
+![create.png](images/create.png)
 For _customers_, when in a store, you can buy items from the store, sell items to the store, and browse the store's catalog.
+![customer.png](images/customer.png)
 
 ### Why Command Shops?
 Really this stemmed from nostalgia when I used to play on my friend's cousin's Minecraft server where it used Towny and 
