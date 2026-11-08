@@ -5,7 +5,7 @@
 ![Shops social image](https://repository-images.githubusercontent.com/388618586/2bc0f5a2-80f8-4cc7-859b-962e4d5e773d)
 
 ### What is Shops?
-_Shops is a vanilla-style, command-driven shopping plugin for Spigot Servers._ 
+_Shops is a vanilla-style, command-driven shopping plugin for Paper and Spigot servers._ 
 
 ![shop-base.png](images/shop-base.png)
 
@@ -13,6 +13,18 @@ As a shopping plugin, you can create location based stores and add/remove/update
 ![create.png](images/create.png)
 For _customers_, when in a store, you can buy items from the store, sell items to the store, and browse the store's catalog.
 ![customer.png](images/customer.png)
+
+### Getting started
+Shops 0.4.0 runs on Paper and Spigot 1.21.11 and 26.x, with Java 21 or newer (Java 25 for 26.x servers). It requires 
+Vault and an economy plugin.
+
+Download it from [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/command-shops/files) or 
+[GitHub Releases](https://github.com/BrendonButler/Shops/releases), then see:
+
+- [Installation](Installation), including upgrade notes and where data is stored
+- [Commands](Commands)
+- [Permissions](Permissions)
+- [Configuration](Configuration)
 
 ### Why Command Shops?
 Really this stemmed from nostalgia when I used to play on my friend's cousin's Minecraft server where it used Towny and 
@@ -38,11 +50,11 @@ feature or request to be in accordance with my goals for this project.
 
 ### How can I contribute?
 If you're looking to implement any of the [open issues](https://github.com/BrendonButler/Shops/issues) please review 
-the [Contributing Guidelines](https://github.com/BrendonButler/Shops/blob/develop/CONTRIBUTING.md).
+the [Contributing Guidelines](https://github.com/BrendonButler/Shops/blob/main/.github/CONTRIBUTING.md).
 
 This can be a great way to add projects and workflows to your portfolio and resumé.
 
-I would like to restate the importance of following the [Contributing Guidelines](https://github.com/BrendonButler/Shops/blob/develop/CONTRIBUTING.md) carefully as to make the review process 
+I would like to restate the importance of following the [Contributing Guidelines](https://github.com/BrendonButler/Shops/blob/main/.github/CONTRIBUTING.md) carefully as to make the review process 
 smoother.
 
 ### Who owns Shops?
@@ -52,7 +64,7 @@ smoother.
         <td style="vertical-align:top;">
             <h3 style="margin:0;"><a href="https://github.com/BrendonButler">Brendon Butler</a></h3>
             <hr style="margin-top:10px;margin-bottom:5px;">
-            I'm a Software Developer who has been programming on-and-off for over 10 years and professionally for a couple years.
+            I'm a Software Developer who has been programming on-and-off for over 10 years and professionally for a handful of years now.
         </td>
     </tr>
 </table>
